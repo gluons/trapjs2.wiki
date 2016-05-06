@@ -2,7 +2,7 @@
 Functions library for easy use.
 
 #### Documentation
- - Installation
+ - [Installation](https://github.com/gluons/trapjs2/wiki/Installation)
  - Usage
     - Node.js
     - AMD (RequireJS)
